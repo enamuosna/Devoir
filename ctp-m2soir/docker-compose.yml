@@ -1,11 +1,9 @@
-version: '3.8'
-
 services:
   app:
     build: .
     container_name: dic2iabd-app
     ports:
-      - "3000:3000"
+      - "8093:3000"       # ← Change 3000 par 8093
     env_file:
       - .env
     depends_on:
